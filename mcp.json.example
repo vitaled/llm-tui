@@ -1,0 +1,25 @@
+{
+  "_comment": "MCP servers loaded at app startup. Format compatible with Claude Desktop / VS Code. Remove or comment out any server you don't want. Env values support ${VAR} substitution from your shell / .env.",
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "C:/Users/dvitale/Documents"
+      ]
+    },
+    "fetch": {
+      "command": "uvx",
+      "args": ["mcp-server-fetch"]
+    },
+    "brave-search": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-brave-search"],
+      "env": {
+        "BRAVE_API_KEY": "${BRAVE_API_KEY}"
+      },
+      "disabled": true
+    }
+  }
+}

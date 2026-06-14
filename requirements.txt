@@ -1,0 +1,4 @@
+textual>=0.79
+openai>=1.40
+python-dotenv>=1.0
+mcp>=1.2

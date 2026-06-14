@@ -1,0 +1,98 @@
+Screen {
+    layout: horizontal;
+    background: $surface;
+}
+
+#sidebar {
+    width: 30;
+    min-width: 24;
+    background: $panel;
+    border-right: solid $primary;
+    padding: 0 1;
+}
+
+#sidebar-title {
+    height: 1;
+    content-align: center middle;
+    color: $accent;
+    text-style: bold;
+}
+
+#new-chat-btn {
+    width: 100%;
+    margin: 1 0;
+}
+
+#chat-list {
+    height: 1fr;
+    background: $panel;
+}
+
+#main {
+    width: 1fr;
+    layout: vertical;
+}
+
+#messages {
+    height: 1fr;
+    padding: 1 2;
+    background: $surface;
+}
+
+.msg-user {
+    color: $accent;
+    text-style: bold;
+    margin-top: 1;
+}
+
+.msg-assistant {
+    color: $success;
+    text-style: bold;
+    margin-top: 1;
+}
+
+.msg-body {
+    margin-bottom: 1;
+    padding-left: 2;
+}
+
+ToolView {
+    margin: 0 0 1 2;
+    padding: 0 1;
+    border-left: thick $warning;
+    background: $boost;
+}
+
+.tool-head {
+    color: $warning;
+    text-style: bold;
+}
+
+.tool-args {
+    color: $text-muted;
+    padding-left: 2;
+}
+
+.tool-result {
+    color: $text;
+    padding-left: 2;
+    margin-top: 1;
+}
+
+#input-area {
+    height: auto;
+    min-height: 3;
+    max-height: 10;
+    border-top: solid $primary;
+    padding: 0 1;
+    background: $panel;
+}
+
+#prompt {
+    height: auto;
+    min-height: 3;
+}
+
+Footer {
+    background: $panel;
+}
